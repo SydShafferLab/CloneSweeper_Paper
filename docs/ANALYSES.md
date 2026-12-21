@@ -20,7 +20,7 @@ The guide does not establish a successful full rerun.
 | [Organize_Data](../Experiments/RV143/2024_10_23_gDNA_Sequencing/Step3_40bp_Scaffold_90Match_3mm/Post_Cluster_Analysis/Scripts/2024_10_23_gDNA_Sequencing/Organize_Data.Rmd) | Required gDNA count organization, calibration, and target-oligo preparation |
 | [Scatter_Plot_Pools_Only](../Experiments/RV143/2024_10_23_gDNA_Sequencing/Step3_40bp_Scaffold_90Match_3mm/Post_Cluster_Analysis/Scripts/2024_10_23_gDNA_Sequencing/Scatter_Plot_Pools_Only.Rmd) | Figure 2E and Supplementary Figure 1E replicate abundance |
 | [qd_diversity](../Experiments/RV143/2024_10_23_gDNA_Sequencing/Step3_40bp_Scaffold_90Match_3mm/Post_Cluster_Analysis/Scripts/2024_10_23_gDNA_Sequencing/qd_diversity.Rmd) | Number-of-barcodes, Shannon, and Simpson sections for Figure 2B-D and Supplementary Figure 1B-D |
-| [Check_Recovery_Library](../Experiments/RV143/2025_2_13_Recovery_Library_Sequencing/Scripts/Check_Recovery_Library.Rmd) | Supplementary Figure 2B recovery-library representation |
+| [Check_Recovery_Library](../Experiments/RV143/2025_2_13_Recovery_Library_Sequencing/Scripts/Check_Recovery_Library.Rmd) | Supplementary Figure 2B enrichment library representation prior to virus production |
 | [Add_SCENIC_Data](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Add_SCENIC_Data.Rmd) | Figure 4F-H regulon activity |
 | [Basic_Barcode_Metrics](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Basic_Barcode_Metrics.Rmd) | Supplementary Figure 2C-E barcode QC |
 | [Cell_Cycle_UMAPs](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Cell_Cycle_UMAPs.Rmd) | Figure 3C-D cell-cycle-regressed UMAPs |
