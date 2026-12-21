@@ -23,7 +23,7 @@ The guide does not establish a successful full rerun.
 | [Check_Recovery_Library](../Experiments/RV143/2025_2_13_Recovery_Library_Sequencing/Scripts/Check_Recovery_Library.Rmd) | Supplementary Figure 2B enrichment library representation prior to virus production |
 | [Add_SCENIC_Data](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Add_SCENIC_Data.Rmd) | Figure 4F-H regulon activity |
 | [Basic_Barcode_Metrics](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Basic_Barcode_Metrics.Rmd) | Supplementary Figure 2C-E barcode QC |
-| [Cell_Cycle_UMAPs](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Cell_Cycle_UMAPs.Rmd) | Figure 3C-D cell-cycle-regressed UMAPs |
+| [Cell_Cycle_UMAPs](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Cell_Cycle_UMAPs.Rmd) | Figure 3C-D cell-cycle-regressed UMAPs, also stacked bar plot in Supplementary Figure 3E and corresponding Chi-Square test |
 | [Compare_Differential_Expression](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Compare_Differential_Expression.Rmd) | Figure 3E, Figure 4A, and Supplementary Figure 3D expression contrasts |
 | [Create_Seurat_Objects](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Create_Seurat_Objects.Rmd) | Required RNA processing and lineage assignment |
 | [Enriched_Lineage_Comparison_Analysis](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Enriched_Lineage_Comparison_Analysis.Rmd) | Supplementary Figure 3C lineage-specific marker expression |
