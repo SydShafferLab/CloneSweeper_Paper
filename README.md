@@ -51,7 +51,9 @@ been verified from a clean checkout. See the [reproduction status](docs/REPRODUC
 FASTQ barcode processing is maintained in separate repositories:
 
 - [BarcodeAnalysis_v2_gDNA](https://github.com/SydShafferLab/BarcodeAnalysis_v2_gDNA)
+- https://github.com/SydShafferLab/BarcodeAnalysis_v2_gDNA/tree/afff266eeee1394ecffac39029170493b166f68c
 - [BarcodeAnalysis_v2.1_10X](https://github.com/SydShafferLab/BarcodeAnalysis_v2.1_10X)
+- https://github.com/SydShafferLab/BarcodeAnalysis_v2.1_10X/tree/915cad74abae210d0ab597de3de805af7637aaf4
 
 The committed RV143 single-cell configuration names the `v2.1_10X` pipeline.
 Its exact analysis commit must be recorded before reproducing the study. These
