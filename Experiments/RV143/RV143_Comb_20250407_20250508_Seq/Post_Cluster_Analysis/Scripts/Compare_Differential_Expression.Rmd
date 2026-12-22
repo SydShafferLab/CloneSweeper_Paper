@@ -519,7 +519,7 @@ p <- ggplot(overall_find_markers_pct_threshold_transduced_vs_not, aes(x = untran
                      breaks = c("FALSE",
                                 "TRUE")) +
   labs(x = "Avg. log2(Enrichment Library +/Enrichment Library -)", 
-       y = "log10(Adj. p-value)")
+       y = "-log10(Adj. p-value)")
 
 p
 
@@ -561,7 +561,7 @@ p <- ggplot(overall_find_markers_pct_threshold_targeted_vs_not, aes(x = targeted
                      breaks = c("FALSE",
                                 "TRUE")) +
   labs(x = "Avg. log2(Enriched/Non-Enriched)", 
-       y = "log10(Adj. p-value)")
+       y = "-log10(Adj. p-value)")
 
 p
 
