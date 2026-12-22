@@ -31,7 +31,7 @@ The guide does not establish a successful full rerun.
 | [Plot_Gene_Expression](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Plot_Gene_Expression.Rmd) | Figure 4B-D expression of DCT, PMEL, TYR, CD44, CD59, and MKI67 |
 | [Plot_Percentage_of_Cells](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Plot_Percentage_of_Cells.Rmd) | Figure 3B targeted-lineage recovery fractions |
 | [Plot_UMAPs](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Plot_UMAPs.Rmd) | Supplementary Figure 3A-B UMAPs without cell-cycle regression |
-| [Pseudobulk_Correlation](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Pseudobulk_Correlation.Rmd) | Supplementary Figure 3E lineage and random-pseudolineage correlations |
+| [Pseudobulk_Correlation](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/Pseudobulk_Correlation.Rmd) | Lineage and random-pseudolineage correlations |
 | [SaveLoom](../Experiments/RV143/RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Scripts/SaveLoom.Rmd) | Required enriched-sample count export for external SCENIC processing |
 
 Figure 1D image processing uses
