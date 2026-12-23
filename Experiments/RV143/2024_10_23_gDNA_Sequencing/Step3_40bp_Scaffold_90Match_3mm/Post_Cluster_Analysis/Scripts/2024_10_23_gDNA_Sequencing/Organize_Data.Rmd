@@ -143,12 +143,12 @@ write.csv(spike_in_threshold_means, "2024_10_23_gDNA_Sequencing/Step3_40bp_Scaff
 
 ggplot(df_remove_spike_ins, aes(x = `2A`, y = `2B`)) +
    geom_point_rast(raster.dpi = 300) +
-   geom_vline(xintercept = spike_in_20_means["2B"], linetype = "dotted", color = "red") +
-   geom_vline(xintercept = spike_in_100_means["2B"], linetype = "dotted", color = "blue") +
-   geom_vline(xintercept = spike_in_200_means["2B"], linetype = "dotted", color = "orange") +
-   geom_hline(yintercept = spike_in_20_means["2A"], linetype = "dotted", color = "red") +
-   geom_hline(yintercept = spike_in_100_means["2A"], linetype = "dotted", color = "blue") +
-   geom_hline(yintercept = spike_in_200_means["2A"], linetype = "dotted", color = "orange") +
+   geom_vline(xintercept = spike_in_20_means["2A"], linetype = "dotted", color = "red") +
+   geom_vline(xintercept = spike_in_100_means["2A"], linetype = "dotted", color = "blue") +
+   geom_vline(xintercept = spike_in_200_means["2A"], linetype = "dotted", color = "orange") +
+   geom_hline(yintercept = spike_in_20_means["2B"], linetype = "dotted", color = "red") +
+   geom_hline(yintercept = spike_in_100_means["2B"], linetype = "dotted", color = "blue") +
+   geom_hline(yintercept = spike_in_200_means["2B"], linetype = "dotted", color = "orange") +
    theme(text = element_text(family = "Helvetica Neue")) +
    coord_fixed(ratio = 1)
 
