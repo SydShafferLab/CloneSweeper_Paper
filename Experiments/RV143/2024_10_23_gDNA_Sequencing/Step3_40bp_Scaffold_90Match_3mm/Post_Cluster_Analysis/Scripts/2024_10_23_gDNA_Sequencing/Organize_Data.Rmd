@@ -77,12 +77,12 @@ df_spike_in_counts <- data[(rownames(data) %in% spike_ins$sequence), ]
 #Rearrange so same order as in spike-in dataframe:
 df_spike_in_counts <- data[c(spike_ins$sequence),]
 
+#Add cell numbers to spike-in cound dataframe:
+df_spike_in_counts$Cell_Numbers <- spike_ins$spike_med
+
 plot(df_spike_in_counts$Pre1, df_spike_in_counts$Pre2, col=factor(df_spike_in_counts$Cell_Numbers), pch=16)
 plot(df_spike_in_counts$"1A", df_spike_in_counts$"2A", col=factor(df_spike_in_counts$Cell_Numbers), pch=16)
 plot(df_spike_in_counts$"1B", df_spike_in_counts$"2B", col=factor(df_spike_in_counts$Cell_Numbers), pch=16)
-
-#Add cell numbers to spike-in cound dataframe:
-df_spike_in_counts$Cell_Numbers <- spike_ins$spike_med
 
 #Create dataframe without spike-ins:
 df_remove_spike_ins <- data[!(rownames(data) %in% spike_ins$sequence), ]
