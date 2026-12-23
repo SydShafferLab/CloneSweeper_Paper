@@ -28,6 +28,8 @@ library(Cairo)
 library(ggplot2)
 library(egg)
 
+getwd()
+
 ```
 
 #Set font size and type:
@@ -61,6 +63,9 @@ markers_targeted_vs_not <- read.csv("RV143_Comb_20250407_20250508_Seq/Post_Clust
 #Subset to genes that are significant with adjusted p-value and detected in >= 5% for targeted vs untargeted:
 ```{r, include=FALSE}
 
+#Get background genes based on pct threshold (arguably expressed genes):
+background_genes <- rownames(markers_targeted_vs_not[(markers_targeted_vs_not$pct.1 >= pct_threshold) & (markers_targeted_vs_not$pct.2 >= pct_threshold),])
+
 markers_targeted_vs_not_thresholded <- markers_targeted_vs_not[((markers_targeted_vs_not$pct.1 >= pct_threshold) & (markers_targeted_vs_not$pct.2 >= pct_threshold)) & (markers_targeted_vs_not$p_val_adj < 0.05),]
 
 #split into negative and positive fold change:
@@ -84,16 +89,16 @@ go_bp_sets <- msigdbr(species = "Homo sapiens", collection = "C5", subcollection
 #Run geneset analysis:
 ```{r, include=FALSE}
 
-positive_GSEA_targeted_Hallmarks <- enricher(row.names(markers_targeted_vs_not_thresholded_positive), TERM2GENE=gene_sets_Hallmarks)
+positive_GSEA_targeted_Hallmarks <- enricher(row.names(markers_targeted_vs_not_thresholded_positive), TERM2GENE=gene_sets_Hallmarks, universe = background_genes)
 
-negative_GSEA_targeted_Hallmarks <- enricher(row.names(markers_targeted_vs_not_thresholded_negative), TERM2GENE=gene_sets_Hallmarks)
-
-
+negative_GSEA_targeted_Hallmarks <- enricher(row.names(markers_targeted_vs_not_thresholded_negative), TERM2GENE=gene_sets_Hallmarks, universe = background_genes)
 
 
-positive_GSEA_targeted_bp <- enricher(row.names(markers_targeted_vs_not_thresholded_positive), TERM2GENE=go_bp_sets)
 
-negative_GSEA_targeted_bp <- enricher(row.names(markers_targeted_vs_not_thresholded_negative), TERM2GENE=go_bp_sets)
+
+positive_GSEA_targeted_bp <- enricher(row.names(markers_targeted_vs_not_thresholded_positive), TERM2GENE=go_bp_sets, universe = background_genes)
+
+negative_GSEA_targeted_bp <- enricher(row.names(markers_targeted_vs_not_thresholded_negative), TERM2GENE=go_bp_sets, universe = background_genes)
 
 
 
@@ -227,7 +232,7 @@ ggplot(positive_GSEA_targeted_Hallmarks_df, aes(x = reorder(ID, GeneRatio_numeri
 ggsave(filename = "RV143_Comb_20250407_20250508_Seq/Post_Cluster_Analysis/Plots/Gene_Set_Analysis/barplot_pos_hallmarks_pvalues.pdf",
        device = cairo_pdf,
        width = 2, 
-       height = 5)
+       height = 5.5)
 
 ```
 
