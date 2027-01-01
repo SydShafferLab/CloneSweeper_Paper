@@ -1,0 +1,26 @@
+Fig_19geneCore_v2 build
+spec: <PROJECT_ROOT>/Revision_Response/Paper_Figure_Template/paper_figure_spec.json
+content width 540, margin 36, band 16, gap 12
+
+closing an already-open Fig_19geneCore_v2.ai so the fresh copy is what gets opened
+opened Fig_19geneCore_v2.ai   (template and Fig_19geneCore.ai both untouched)
+Panel A  panel_heatmap_with_NT.pdf
+   artwork 525.39 x 323.06 pt, clips released 1, frames re-faced 50 (19 italic), resized 0
+   placed left 36, top 52, bottom 375.06
+Panel B  panel_lineage_scores.pdf
+   artwork 249.08 x 122.7 pt, clips released 1, frames re-faced 13 (0 italic), resized 0
+   placed left 36, top 410, bottom 532.7
+Panel C  panel_holdout.pdf
+   artwork 249.08 x 192.7 pt, clips released 1, frames re-faced 22 (0 italic), resized 0
+   placed left 314, top 410, bottom 602.7
+
+ink ends 602.7 pt of 792  (tallest reference figure 545.5)
+type audit, 343 text frames
+  3 x HelveticaNeue-Bold @ 14
+  264 x HelveticaNeue-Light @ 8
+  76 x HelveticaNeue-LightItalic @ 8
+  all frames on spec
+
+saved <PROJECT_ROOT>/analysis/signature_19_core/outputs/illustrator/Fig_19geneCore_v2.ai
+saved <PROJECT_ROOT>/analysis/signature_19_core/outputs/illustrator/Fig_19geneCore_v2.pdf
+BUILD COMPLETE

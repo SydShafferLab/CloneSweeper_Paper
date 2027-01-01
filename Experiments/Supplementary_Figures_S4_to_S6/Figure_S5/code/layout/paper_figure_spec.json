@@ -1,0 +1,57 @@
+{
+  "_comment": "Figure specification for Vander Velde et al., CloneSweeper. Measured from the six reference files in Revision_Response/Illustrator_sources_from_Drive on 2026-12-03. Single source of truth: the template script and the panel scripts both read this file rather than carrying their own copies of the numbers.",
+
+  "artboard": {
+    "width_pt": 612,
+    "height_pt": 792,
+    "name": "US Letter",
+    "color_mode": "RGB",
+    "_measured_from": "Figure_1..4, Supp_2, Supp_3, and all seven Figure_3_BCD_single_row versions. Every file agrees exactly, one artboard each."
+  },
+
+  "margins_pt": {
+    "left": 36,
+    "right": 36,
+    "top": 36,
+    "bottom": null,
+    "_measured_range": "left 33.6 to 41.8, top 34.9 to 42.4, right 33.6 to 42.5, excluding Supp_3",
+    "_bottom_note": "There is no bottom margin. Figures are top-aligned and stop where the content stops, leaving 207 to 400 pt of unused page.",
+    "_outlier": "Supp_3 runs 55.1 left and 50.4 right, about 35 pt narrower than the others."
+  },
+
+  "content_pt": {
+    "width": 540,
+    "_derivation": "612 - 2 x 36. Matches the measured content widths of 534.1 to 541.8.",
+    "max_observed_height": 545.5,
+    "_height_note": "Figure_2 is the tallest. No reference figure fills the page height, so this is an observation rather than a limit."
+  },
+
+  "type": {
+    "body": { "font": "HelveticaNeue-Light", "size_pt": 8 },
+    "body_italic": { "font": "HelveticaNeue-LightItalic", "size_pt": 8 },
+    "panel_letter": { "font": "HelveticaNeue-Bold", "size_pt": 14 },
+    "_measured_from": "703 spans at Light 8 pt, 35 at Bold 14 pt, 8 at LightItalic 8 pt across the six reference files.",
+    "_stragglers": "The originals also carry 41 spans at 8.07 pt, 34 at 4.66 pt, 7 at 8.34 pt and 2 at Bold 8 pt. The spec is the dominant setting, not a description of every frame.",
+    "_font_name_note": "The PDF stream truncates the italic to HelveticaNeue-LightItali. The PostScript name to request is HelveticaNeue-LightItalic."
+  },
+
+  "layers": {
+    "artwork": "Layer 1",
+    "labels": "Layer 2",
+    "_note": "Labels sit above artwork. Panel groups on the artwork layer are named Panel A, Panel B and so on."
+  },
+
+  "panel_generation": {
+    "ink_colour": "#333333",
+    "axis_linewidth_pt": 0.45,
+    "axis_edge_colour": "#777777",
+    "pdf_fonttype": 42,
+    "_source": "restyle_upload_panels.py in Revision_Response, not measured from the reference .ai files.",
+    "_sizing_rule": "Generate each panel at the size it will occupy. Enlarging type inside a finished PDF cannot re-flow the layout, so labels collide. Set the figure size and let the plot area absorb it."
+  },
+
+  "assembly": {
+    "embed_panels": true,
+    "_embed_note": "Illustrator discards a PDF crop box on embed. A panel that draws outside its page box reappears in full and no clipping mask applied afterwards survives, so panels must be generated with their content inside the page box."
+  }
+}
