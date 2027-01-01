@@ -1,4 +1,4 @@
-# Supplementary Figures S4 to S6, Vander Velde et al., CloneSweeper (Cell Systems revision)
+# Supplementary Figures S4 to S6
 
 This folder holds three supplementary figures and Supplementary Table 6 added in revision. Each figure folder has its final Illustrator file, PDF, PNG, caption, and the self-contained code bundle that regenerates every data panel.
 
@@ -11,16 +11,6 @@ This folder holds three supplementary figures and Supplementary Table 6 added in
 | `Figure_S6/` | Supplementary Figure 6 (untreated bottleneck control library): experimental design (A), control UMAP (B), 19-gene score across populations (C), Figure 4 benchmark against control lineages (D, E). |
 | `Supplementary_Table_6_Clonal_Memory_Genes.xlsx` | Supplementary Table 6: reproducible clonal memory genes across lineages. |
 | `Methods_additions_new_supplementary_figures.docx` | Methods text for Figures S4 to S6, formatted with the manuscript's Word styles. |
-
-Each figure folder contains:
-
-| File | Contents |
-| --- | --- |
-| `Figure_S<N>.ai` | Final Illustrator figure. |
-| `Figure_S<N>.pdf` | PDF exported from Illustrator. |
-| `Figure_S<N>.png` | PNG exported from Illustrator. |
-| `caption.txt` | Figure legend. |
-| `code/` | Scripts, inputs, and outputs. `code/README.md` maps each panel to its script and lists software versions. `code/VERIFICATION.md` records the rerun. |
 
 ## Rerunning
 
