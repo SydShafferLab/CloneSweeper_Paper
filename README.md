@@ -30,6 +30,7 @@ in the repository but are outside the documented manuscript workflow.
 | [RV143 gDNA](Experiments/RV143/2024_10_23_gDNA_Sequencing/Step3_40bp_Scaffold_90Match_3mm) | Barcode pipeline configuration, abundance and diversity notebooks |
 | [Recovery library](Experiments/RV143/2025_2_13_Recovery_Library_Sequencing) | Library representation notebook and one previously exported plot |
 | [RV143 single-cell](Experiments/RV143/RV143_Comb_20250407_20250508_Seq) | Cell Ranger job, barcode configuration, Seurat and downstream notebooks |
+| [Supplementary_Figures_S4_to_S6](Experiments/Supplementary_Figures_S4_to_S6)| Scripts for supplementary figure S4 to S6, including additional single-cell analyses of RV143 scRNA-seq and analysis of bottleneck control scRNA-seq |
 | [docs](docs) | Inputs, dependencies, execution order, figure mapping, and validation status |
 | [scripts](scripts) | Input preflight, package/version check, and notebook syntax check |
 
